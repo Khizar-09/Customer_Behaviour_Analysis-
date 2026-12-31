@@ -8,8 +8,8 @@ This project demonstrates an end-to-end data analytics workflow, starting from r
 The goal of this project is to extract meaningful insights and present them in a clear, business-friendly format.
 
 🛠️ Tools & Technologies
-Python (Pandas, NumPy, Matplotlib, Seaborn)
-SQL (PostgreSQL / MySQL / SQL Server)
+Python (Pandas)
+SQL (MySQL)
 Power BI (Dashboard & visualization)
 Jupyter Notebook / VS Code
 🔄 Project Workflow
