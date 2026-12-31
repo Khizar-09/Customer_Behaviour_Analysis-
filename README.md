@@ -1,4 +1,4 @@
-# Customer_Behaviour_Analysis-
+# Customer Behavior Data Analyst Project
 Data Analysis project Showcasing Customer behaviour analysis using Python, SQL, Power BI
 
 📌 Overview
@@ -38,3 +38,4 @@ Extract key business insights
 Built interactive dashboard
 Included KPIs and key metrics
 Enabled filtering for dynamic insights
+<img width="4872" height="2656" alt="image" src="https://github.com/user-attachments/assets/b984515a-19db-4e41-866d-cde89aa967be" />
